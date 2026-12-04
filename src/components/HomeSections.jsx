@@ -38,12 +38,18 @@ const HomeSections = () => {
     return (
         <>
 
-            
+
+
+
+            {/* ========================================
+    FAST MOVING PRODUCTS
+======================================== */}
 
             <section className="bg-white py-10 px-4 md:px-8">
 
                 <div className="max-w-7xl mx-auto">
 
+                    {/* HEADING */}
 
                     <div className="text-center mb-8">
 
@@ -61,6 +67,7 @@ const HomeSections = () => {
 
                     </div>
 
+                    {/* PRODUCTS GRID */}
 
                     <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
 
@@ -68,36 +75,54 @@ const HomeSections = () => {
 
                             <div
                                 key={index}
-                                className="bg-white rounded-[22px] overflow-hidden group shadow-md hover:shadow-lg transition duration-300"
+                                className="bg-white rounded-[22px] overflow-hidden group shadow-md hover:shadow-xl transition-all duration-300 flex flex-col"
                             >
 
+                                {/* PRODUCT IMAGE */}
 
-                                <div className="relative h-[280px] md:h-[300px] flex items-center justify-center px-6 pt-5">
+                                <div className="relative h-[280px] md:h-[300px] flex items-center justify-center px-6 pt-5 overflow-hidden">
 
                                     <img
                                         src={product.image}
                                         alt={product.name}
-                                        className="h-full w-full object-contain group-hover:scale-105 transition duration-500"
+                                        className="h-full w-full object-contain group-hover:scale-105 transition-transform duration-500"
                                     />
 
+                                    {/* WEIGHT BADGE */}
 
                                     <span className="absolute bottom-4 right-5 bg-white text-[#710000] text-lg font-semibold px-3 py-1.5 rounded-full shadow">
                                         {product.weight}
                                     </span>
 
+                                    {/* VIEW PRODUCT BUTTON - IMAGE BOTTOM */}
+
+                                    <Link
+                                        to="/products"
+                                        className="absolute bottom-0 left-0 w-full bg-[#710000] text-white py-3 flex items-center justify-center gap-2 font-semibold opacity-0 translate-y-full group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-300 z-10"
+                                    >
+                                        View Product
+                                        <ArrowRight size={18} />
+                                    </Link>
+
                                 </div>
 
+                                {/* PRODUCT DETAILS */}
 
-                                <div className="px-5 pb-5 pt-2 md:px-6">
+                                <div className="px-5 pt-4 pb-5 md:px-6 flex-1">
+
+                                    {/* PRODUCT NAME */}
 
                                     <h3 className="font-semibold text-[#710000] text-xl md:text-2xl">
                                         {product.name}
                                     </h3>
 
+                                    {/* DESCRIPTION */}
+
                                     <p className="text-gray-500 text-sm md:text-base leading-6 mt-2 line-clamp-2">
                                         {product.description}
                                     </p>
 
+                                    {/* PRICE AND CART */}
 
                                     <div className="flex justify-between items-center mt-3">
 
@@ -115,6 +140,7 @@ const HomeSections = () => {
 
                                     </div>
 
+                                    {/* STAR RATINGS */}
 
                                     <div className="flex items-center gap-1 mt-3 text-yellow-400">
 
@@ -143,6 +169,7 @@ const HomeSections = () => {
 
                     </div>
 
+                    {/* VIEW ALL PRODUCTS */}
 
                     <div className="text-center mt-10">
 
@@ -161,7 +188,7 @@ const HomeSections = () => {
             </section>
 
 
-           
+
 
             <section className="relative w-full h-[350px] md:h-[500px] overflow-hidden group cursor-pointer">
 
@@ -207,7 +234,7 @@ const HomeSections = () => {
             </section>
 
 
-        
+
 
             <section className="bg-white py-16 md:py-20 px-4 md:px-8">
 
