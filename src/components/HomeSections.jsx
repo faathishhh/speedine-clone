@@ -315,168 +315,269 @@ const HomeSections = () => {
                 FOOTER
             ======================================== */}
 
-            <footer className="bg-[#3d101d] text-white pt-16 pb-6 px-5 md:px-8">
 
-                <div className="max-w-7xl mx-auto">
+            {/* ========================================
+    FOOTER SECTION
+======================================== */}
 
-                    <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-12">
+            <footer
+                className="relative overflow-hidden text-white px-5 md:px-10 pt-10 pb-5"
+                style={{
+                    backgroundColor: "#590b0b",
+                    backgroundImage: `
+            radial-gradient(circle at 10% 20%, transparent 0 25px, rgba(190,130,50,0.12) 26px 27px, transparent 28px),
+            radial-gradient(circle at 80% 70%, transparent 0 35px, rgba(190,130,50,0.10) 36px 37px, transparent 38px)
+        `
+                }}
+            >
 
-                        {/* BRAND */}
+                <div className="max-w-7xl mx-auto relative z-10">
+
+                    {/* TOP FOOTER */}
+
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-16 pb-8">
+
+                        {/* QUICK LINKS */}
 
                         <div>
 
-                            <h2 className="text-3xl font-bold">
-                                spee<span className="text-[#e6b879]">Dine</span>
-                            </h2>
+                            <h3 className="text-xl font-bold mb-5">
+                                Quick Links
+                            </h3>
 
-                            <p className="text-gray-300 text-sm leading-7 mt-5">
-                                Bringing authentic flavours to your kitchen.
-                                Discover delicious products and make every
-                                meal special with speeDine.
-                            </p>
+                            <ul className="space-y-2 text-lg">
 
-                            <div className="flex flex-wrap gap-5 mt-6">
+                                <li>
+                                    <Link to="/" className="hover:text-[#e6b879] transition">
+                                        Home
+                                    </Link>
+                                </li>
 
-                                <a href="#" className="hover:text-[#e6b879] transition">
-                                    Instagram
+                                <li>
+                                    <Link to="/about" className="hover:text-[#e6b879] transition">
+                                        About
+                                    </Link>
+                                </li>
+
+                                <li>
+                                    <Link to="/products" className="hover:text-[#e6b879] transition">
+                                        Products
+                                    </Link>
+                                </li>
+
+                                <li>
+                                    <Link to="/contact" className="hover:text-[#e6b879] transition">
+                                        Contact
+                                    </Link>
+                                </li>
+
+                                <li>
+                                    <Link to="/account" className="hover:text-[#e6b879] transition">
+                                        Account
+                                    </Link>
+                                </li>
+
+                            </ul>
+
+                        </div>
+
+
+                        {/* ADDRESS */}
+
+                        <div>
+
+                            <h3 className="text-xl font-bold mb-5">
+                                Address
+                            </h3>
+
+                            <div className="space-y-2 text-lg">
+
+                                <p className="font-semibold">
+                                    SpeeDine
+                                </p>
+
+                                <p>
+                                    Malappuram,
+                                </p>
+
+                                <p>
+                                    Kerala 673633 India
+                                </p>
+
+                                <a
+                                    href="tel:+918136897787"
+                                    className="block hover:text-[#e6b879] transition"
+                                >
+                                    +91 81368 97787
                                 </a>
 
-                                <a href="#" className="hover:text-[#e6b879] transition">
-                                    Facebook
-                                </a>
-
-                                <a href="#" className="hover:text-[#e6b879] transition">
-                                    YouTube
+                                <a
+                                    href="mailto:speedline.in@gmail.com"
+                                    className="block hover:text-[#e6b879] transition"
+                                >
+                                    speedline.in@gmail.com
                                 </a>
 
                             </div>
 
                         </div>
 
-                        {/* QUICK LINKS */}
+
+                        {/* FOLLOW US */}
 
                         <div>
 
-                            <h3 className="font-bold text-lg mb-6">
-                                Quick Links
+                            <h3 className="text-xl font-bold mb-5">
+                                Follow Us
                             </h3>
 
-                            <ul className="space-y-4 text-gray-300 text-sm">
+                            <div className="flex flex-wrap items-center gap-3">
 
-                                <li>
-                                    <Link to="/" className="hover:text-[#e6b879]">
-                                        Home
-                                    </Link>
-                                </li>
+                                {/* INSTAGRAM */}
 
-                                <li>
-                                    <Link to="/about" className="hover:text-[#e6b879]">
-                                        About Us
-                                    </Link>
-                                </li>
+                                <a
+                                    href="https://instagram.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Instagram"
+                                    className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#e6b879] hover:text-[#590b0b] transition"
+                                >
+                                    <span className="text-xl font-bold">◎</span>
+                                </a>
 
-                                <li>
-                                    <Link to="/products" className="hover:text-[#e6b879]">
-                                        Products
-                                    </Link>
-                                </li>
+                                {/* FACEBOOK */}
 
-                                <li>
-                                    <Link to="/recipes" className="hover:text-[#e6b879]">
-                                        Recipes
-                                    </Link>
-                                </li>
+                                <a
+                                    href="https://facebook.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Facebook"
+                                    className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#e6b879] hover:text-[#590b0b] transition"
+                                >
+                                    <span className="text-2xl font-bold">f</span>
+                                </a>
 
-                                <li>
-                                    <Link to="/contact" className="hover:text-[#e6b879]">
-                                        Contact
-                                    </Link>
-                                </li>
+                                {/* X */}
 
-                            </ul>
+                                <a
+                                    href="https://x.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="X"
+                                    className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#e6b879] hover:text-[#590b0b] transition"
+                                >
+                                    <span className="text-xl font-bold">𝕏</span>
+                                </a>
 
-                        </div>
+                                {/* PINTEREST */}
 
-                        {/* CUSTOMER SERVICE */}
+                                <a
+                                    href="https://pinterest.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="Pinterest"
+                                    className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#e6b879] hover:text-[#590b0b] transition"
+                                >
+                                    <span className="text-xl font-bold">℘</span>
+                                </a>
 
-                        <div>
+                                {/* YOUTUBE */}
 
-                            <h3 className="font-bold text-lg mb-6">
-                                Customer Service
-                            </h3>
+                                <a
+                                    href="https://youtube.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="YouTube"
+                                    className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#e6b879] hover:text-[#590b0b] transition"
+                                >
+                                    <span className="text-lg">▶</span>
+                                </a>
 
-                            <ul className="space-y-4 text-gray-300 text-sm">
+                                {/* LINKEDIN */}
 
-                                <li>
-                                    <Link to="/faq" className="hover:text-[#e6b879]">
-                                        FAQs
-                                    </Link>
-                                </li>
+                                <a
+                                    href="https://linkedin.com/"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    aria-label="LinkedIn"
+                                    className="w-11 h-11 rounded-full bg-white/10 flex items-center justify-center hover:bg-[#e6b879] hover:text-[#590b0b] transition"
+                                >
+                                    <span className="text-lg font-bold">in</span>
+                                </a>
 
-                                <li>
-                                    <Link to="/shipping" className="hover:text-[#e6b879]">
-                                        Shipping Policy
-                                    </Link>
-                                </li>
-
-                                <li>
-                                    <Link to="/returns" className="hover:text-[#e6b879]">
-                                        Return Policy
-                                    </Link>
-                                </li>
-
-                                <li>
-                                    <Link to="/privacy" className="hover:text-[#e6b879]">
-                                        Privacy Policy
-                                    </Link>
-                                </li>
-
-                            </ul>
-
-                        </div>
-
-                        {/* CONTACT */}
-
-                        <div>
-
-                            <h3 className="font-bold text-lg mb-6">
-                                Contact Us
-                            </h3>
-
-                            <ul className="space-y-5 text-gray-300 text-sm">
-
-                                <li className="flex gap-3 items-start">
-                                    <MapPin size={19} className="text-[#e6b879] shrink-0" />
-                                    <span>Your business address</span>
-                                </li>
-
-                                <li className="flex gap-3 items-center">
-                                    <Phone size={18} className="text-[#e6b879] shrink-0" />
-                                    <span>Your phone number</span>
-                                </li>
-
-                                <li className="flex gap-3 items-center">
-                                    <Mail size={18} className="text-[#e6b879] shrink-0" />
-                                    <span>Your email address</span>
-                                </li>
-
-                            </ul>
+                            </div>
 
                         </div>
 
                     </div>
 
-                    {/* COPYRIGHT */}
 
-                    <div className="border-t border-white/20 pt-6 text-center text-gray-300 text-sm">
+                    {/* DASHED DIVIDER */}
 
-                        © {new Date().getFullYear()} speeDine. All Rights Reserved.
+                    <div className="border-t border-dashed border-white/60"></div>
+
+
+                    {/* BOTTOM FOOTER */}
+
+                    <div className="text-center pt-5 space-y-2">
+
+                        {/* POLICY LINKS */}
+
+                        <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 text-base">
+
+                            <Link
+                                to="/privacy"
+                                className="hover:text-[#e6b879] transition"
+                            >
+                                Privacy Policy
+                            </Link>
+
+                            <span className="text-white/50">|</span>
+
+                            <Link
+                                to="/terms"
+                                className="hover:text-[#e6b879] transition"
+                            >
+                                Terms & Conditions
+                            </Link>
+
+                            <span className="text-white/50">|</span>
+
+                            <Link
+                                to="/returns"
+                                className="hover:text-[#e6b879] transition"
+                            >
+                                Return & Refund Policy
+                            </Link>
+
+                        </div>
+
+
+                        {/* COPYRIGHT */}
+
+                        <p className="text-base">
+                            © {new Date().getFullYear()} SpeeDine. All rights reserved.
+                        </p>
+
+
+                        {/* DEVELOPER CREDIT */}
+
+                        <p className="text-base">
+                            Powered by{" "}
+                            <a
+                                href="#"
+                                className="text-blue-400 hover:text-blue-300 transition"
+                            >
+                                extechnology
+                            </a>
+                        </p>
 
                     </div>
 
                 </div>
 
             </footer>
+
 
         </>
     );
