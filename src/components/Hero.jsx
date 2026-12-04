@@ -1,12 +1,10 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 
-// Left side images
 import left1 from "../assets/left1.webp";
 import left2 from "../assets/left2.webp";
 import left3 from "../assets/left3.webp";
 
-// Right side images
 import right1 from "../assets/right1.webp";
 import right2 from "../assets/right2.webp";
 import right3 from "../assets/right3.webp";
@@ -87,7 +85,6 @@ const Hero = () => {
                     </div>
 
 
-                    {/* RIGHT SIDE - RECIPE CARDS */}
 
                     <div className="grid grid-cols-2 grid-rows-2 gap-4">
 
@@ -99,7 +96,6 @@ const Hero = () => {
                                 className="relative overflow-hidden rounded-2xl min-h-[130px] group"
                             >
 
-                                {/* Recipe Image */}
 
                                 <img
                                     src={recipe.image}
@@ -107,11 +103,9 @@ const Hero = () => {
                                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                                 />
 
-                                {/* Dark Overlay */}
 
                                 <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/10 to-transparent" />
 
-                                {/* Recipe Title */}
 
                                 <div className="absolute bottom-3 left-2 right-2 text-center">
 

@@ -14,7 +14,6 @@ import {
 
 const HomeSections = () => {
 
-    // FAST MOVING PRODUCTS
     const products = [
         {
             name: "Spicy Fish Curry 100g",
@@ -39,15 +38,12 @@ const HomeSections = () => {
     return (
         <>
 
-            {/* ========================================
-                FAST MOVING PRODUCTS
-            ======================================== */}
+            
 
             <section className="bg-white py-10 px-4 md:px-8">
 
                 <div className="max-w-7xl mx-auto">
 
-                    {/* HEADING */}
 
                     <div className="text-center mb-8">
 
@@ -65,7 +61,6 @@ const HomeSections = () => {
 
                     </div>
 
-                    {/* PRODUCTS GRID */}
 
                     <div className="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
 
@@ -76,7 +71,6 @@ const HomeSections = () => {
                                 className="bg-white rounded-[22px] overflow-hidden group shadow-md hover:shadow-lg transition duration-300"
                             >
 
-                                {/* PRODUCT IMAGE */}
 
                                 <div className="relative h-[280px] md:h-[300px] flex items-center justify-center px-6 pt-5">
 
@@ -86,7 +80,6 @@ const HomeSections = () => {
                                         className="h-full w-full object-contain group-hover:scale-105 transition duration-500"
                                     />
 
-                                    {/* WEIGHT BADGE */}
 
                                     <span className="absolute bottom-4 right-5 bg-white text-[#710000] text-lg font-semibold px-3 py-1.5 rounded-full shadow">
                                         {product.weight}
@@ -94,7 +87,6 @@ const HomeSections = () => {
 
                                 </div>
 
-                                {/* PRODUCT DETAILS */}
 
                                 <div className="px-5 pb-5 pt-2 md:px-6">
 
@@ -106,7 +98,6 @@ const HomeSections = () => {
                                         {product.description}
                                     </p>
 
-                                    {/* PRICE AND CART */}
 
                                     <div className="flex justify-between items-center mt-3">
 
@@ -124,7 +115,6 @@ const HomeSections = () => {
 
                                     </div>
 
-                                    {/* STAR RATINGS */}
 
                                     <div className="flex items-center gap-1 mt-3 text-yellow-400">
 
@@ -153,7 +143,6 @@ const HomeSections = () => {
 
                     </div>
 
-                    {/* VIEW ALL PRODUCTS */}
 
                     <div className="text-center mt-10">
 
@@ -172,13 +161,10 @@ const HomeSections = () => {
             </section>
 
 
-            {/* ========================================
-                PROMOTIONAL VIDEO SECTION
-            ======================================== */}
+           
 
             <section className="relative w-full h-[350px] md:h-[500px] overflow-hidden group cursor-pointer">
 
-                {/* BACKGROUND IMAGE */}
 
                 <img
                     src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=1600"
@@ -186,15 +172,12 @@ const HomeSections = () => {
                     className="absolute inset-0 w-full h-full object-cover transition-transform duration-1000 group-hover:scale-110"
                 />
 
-                {/* DARK OVERLAY */}
 
                 <div className="absolute inset-0 bg-black/30 group-hover:bg-black/60 transition-all duration-700" />
 
-                {/* CONTENT */}
 
                 <div className="relative z-10 w-full h-full flex flex-col items-center justify-center text-center px-5">
 
-                    {/* PLAY BUTTON */}
 
                     <button
                         type="button"
@@ -204,7 +187,6 @@ const HomeSections = () => {
                         <Play size={32} fill="currentColor" />
                     </button>
 
-                    {/* HIDDEN TEXT - APPEARS ON HOVER */}
 
                     <div className="mt-7 opacity-0 translate-y-8 group-hover:opacity-100 group-hover:translate-y-0 transition-all duration-700">
 
@@ -225,15 +207,12 @@ const HomeSections = () => {
             </section>
 
 
-            {/* ========================================
-                ABOUT SECTION
-            ======================================== */}
+        
 
             <section className="bg-white py-16 md:py-20 px-4 md:px-8">
 
                 <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
 
-                    {/* LEFT SIDE - DESCRIPTION */}
 
                     <div className="md:pr-8">
 
@@ -268,7 +247,6 @@ const HomeSections = () => {
 
                     </div>
 
-                    {/* RIGHT SIDE - FOUR IMAGES */}
 
                     <div className="grid grid-cols-2 gap-4">
 
@@ -311,14 +289,6 @@ const HomeSections = () => {
             </section>
 
 
-            {/* ========================================
-                FOOTER
-            ======================================== */}
-
-
-            {/* ========================================
-    FOOTER SECTION
-======================================== */}
 
             <footer
                 className="relative overflow-hidden text-white px-5 md:px-10 pt-10 pb-5"
@@ -333,11 +303,9 @@ const HomeSections = () => {
 
                 <div className="max-w-7xl mx-auto relative z-10">
 
-                    {/* TOP FOOTER */}
 
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-16 pb-8">
 
-                        {/* QUICK LINKS */}
 
                         <div>
 
@@ -382,7 +350,6 @@ const HomeSections = () => {
                         </div>
 
 
-                        {/* ADDRESS */}
 
                         <div>
 
@@ -423,7 +390,6 @@ const HomeSections = () => {
                         </div>
 
 
-                        {/* FOLLOW US */}
 
                         <div>
 
@@ -433,7 +399,6 @@ const HomeSections = () => {
 
                             <div className="flex flex-wrap items-center gap-3">
 
-                                {/* INSTAGRAM */}
 
                                 <a
                                     href="https://instagram.com/"
@@ -445,7 +410,6 @@ const HomeSections = () => {
                                     <span className="text-xl font-bold">◎</span>
                                 </a>
 
-                                {/* FACEBOOK */}
 
                                 <a
                                     href="https://facebook.com/"
@@ -457,7 +421,6 @@ const HomeSections = () => {
                                     <span className="text-2xl font-bold">f</span>
                                 </a>
 
-                                {/* X */}
 
                                 <a
                                     href="https://x.com/"
@@ -469,7 +432,6 @@ const HomeSections = () => {
                                     <span className="text-xl font-bold">𝕏</span>
                                 </a>
 
-                                {/* PINTEREST */}
 
                                 <a
                                     href="https://pinterest.com/"
@@ -481,7 +443,6 @@ const HomeSections = () => {
                                     <span className="text-xl font-bold">℘</span>
                                 </a>
 
-                                {/* YOUTUBE */}
 
                                 <a
                                     href="https://youtube.com/"
@@ -493,7 +454,6 @@ const HomeSections = () => {
                                     <span className="text-lg">▶</span>
                                 </a>
 
-                                {/* LINKEDIN */}
 
                                 <a
                                     href="https://linkedin.com/"
@@ -512,16 +472,13 @@ const HomeSections = () => {
                     </div>
 
 
-                    {/* DASHED DIVIDER */}
 
                     <div className="border-t border-dashed border-white/60"></div>
 
 
-                    {/* BOTTOM FOOTER */}
 
                     <div className="text-center pt-5 space-y-2">
 
-                        {/* POLICY LINKS */}
 
                         <div className="flex flex-wrap justify-center items-center gap-x-4 gap-y-2 text-base">
 
@@ -553,14 +510,12 @@ const HomeSections = () => {
                         </div>
 
 
-                        {/* COPYRIGHT */}
 
                         <p className="text-base">
                             © {new Date().getFullYear()} SpeeDine. All rights reserved.
                         </p>
 
 
-                        {/* DEVELOPER CREDIT */}
 
                         <p className="text-base">
                             Powered by{" "}
